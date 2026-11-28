@@ -1,5 +1,21 @@
 [
   {
+    "id": "post-amazon-1795872136122",
+    "merchant": "Amazon",
+    "createdAt": "2026-11-28T13:22:16.121Z",
+    "postedAt": "Today",
+    "caption": "£8.77 (50% OFF — List Price: £17.53!) 🔥\n🚨 STOP SCROLLING! MATCHING CHRISTMAS PJs FOR UNDER £9?! 🎄🎅✨\nHoliday photos and Christmas morning just got 10x cuter! 😍 If you're looking for cozy, festive matching outfits for the kids without breaking the bank, The Children's Place Baby & Kids' Sibling Matching Christmas Pajama Sets are currently 50% OFF and flying off the shelves!\n\n💥 Why parents are snapping these up right now:\n🏆 #1 Best Seller in Baby Boys' Pajama Sets — 200+ bought in the past month!\n🧵 100% Rib-Knit Cotton — ultra-soft, breathable, and stays cozy wash after wash\n🎄 Adorable Festive Prints — Santa Club, Gingerbread Cookie, Milk & Cookies, Pink Nutcracker, Plaid & more\n👶 Sizes for Every Sibling — from Preemie & 0–3M up to Toddler and Big Kid (size 16)\n⭐ 4.7/5 Stars across 1,113 reviews + FREE returns until Jan 31, 2027!",
+    "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/0bbd4a43-32ba-4476-bd68-4ea7ba767650/default.jobtemplate.mp4.480.mp4",
+    "image": "https://m.media-amazon.com/images/I/81EFLOvEelL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1266.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+    "images": [
+      "https://m.media-amazon.com/images/I/81EFLOvEelL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1266.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/81WsUzg9ihL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1266.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/81Brzj8AWxL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1266.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/6187NvoInLL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock"
+    ],
+    "url": "https://link.amazon/B0cywx5xh"
+  },
+  {
     "id": "post-amazon-1795865706400",
     "merchant": "Amazon",
     "createdAt": "2026-11-28T11:35:06.400Z",
@@ -228,7 +244,7 @@
     "video": "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/08c7d130-abc5-4564-b6db-98b4cb43ad9c/default.jobtemplate.mp4.480.mp4",
     "image": "https://m.media-amazon.com/images/I/81+AS6cWGBL._AC_AIweblab1392912,T4_FMavif_SF1014.0,1318.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
     "images": [
-      "https://m.media-amazon.com/images/I/81+AS6cWGBL._AC_AIweblab1392912,T4_FMavif_SF1014.0,1318.5_PQ65_.jpg?aicid=detailPage-mediaBlock"
+      "https://m.media-amazon.com/images/I/81+AS6cWGBL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1318.5_PQ65_.jpg?aicid=detailPage-mediaBlock"
     ],
     "url": "https://link.amazon/B03UDlO3u"
   },
